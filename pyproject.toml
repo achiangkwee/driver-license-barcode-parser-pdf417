@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "driver-license-barcode-parser-pdf417"
+version = "0.1.0"
+description = "Parse the text decoded from the PDF417 barcode on US and Canadian driver licenses and ID cards into named fields with ISO dates."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["aamva", "driver-license", "pdf417", "id-verification", "barcode", "kyc", "document-verification"]
+
+[project.scripts]
+aamva = "aamva.__main__:main"
+
+[tool.setuptools]
+packages = ["aamva"]
